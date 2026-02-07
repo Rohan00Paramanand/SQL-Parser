@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Parser & Validator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>SQL Parser <span class="badge">v1.0</span></h1>
+            <p>Validate your SQL syntax with detailed error reporting.</p>
+        </header>
+
+        <main>
+            <div class="editor-container">
+                <div class="line-numbers" id="lineNumbers">1</div>
+                <textarea id="sqlInput" placeholder="SELECT * FROM table..." spellcheck="false"></textarea>
+            </div>
+
+            <div class="actions">
+                <button id="analyzeBtn">Analyze Query</button>
+                <button id="clearBtn" class="secondary">Clear</button>
+            </div>
+
+            <div id="results" class="results-container hidden">
+                <!-- content injected by js -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Team Hufflepuff</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
